@@ -1,4 +1,4 @@
-# > eco_chat_
+# > eco_chat
 
 Chat simple y minimalista con estilo de terminal retro.
 Letras con brillo, cursor de bloque y cero distracciones.
