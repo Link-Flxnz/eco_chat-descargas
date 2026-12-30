@@ -27,7 +27,7 @@ Android · web · [PS Vita](https://github.com/Link-Flxnz/eco_chat_vita-descarga
 3. Done. New versions are announced and downloaded from inside the app
 
 ### iPhone and PC
-Use it in the browser: https://eco-chat-24912.web.app
+Use it in the browser: https://eco-chat-online.web.app
 (on iPhone: Safari > Share > Add to Home Screen)
 
 ### PS Vita
@@ -81,7 +81,7 @@ Android · web · [PS Vita](https://github.com/Link-Flxnz/eco_chat_vita-descarga
 3. Listo. Las próximas versiones se avisan y se descargan desde la app
 
 **iPhone y PC**
-Úsala desde el navegador: https://eco-chat-24912.web.app
+Úsala desde el navegador: https://eco-chat-online.web.app
 (en iPhone: Safari > Compartir > Agregar a pantalla de inicio)
 
 **PS Vita**
